@@ -36,6 +36,8 @@ from battle.sizing import fighters_at_once, free_memory_mb
 from battle.store import AlreadyRunning, RunNotFound, RunStore
 from battle.team import report
 from battle.team.pipeline import (
+import utils.transport
+import utils.session
     ANGLES,
     DEFAULT_CHECK_TIMEOUT,
     DEFAULT_SECURITY_ROUNDS,

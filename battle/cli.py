@@ -30,6 +30,8 @@ from battle.host import (
 from battle.sizing import PRESETS, Bracket, fighters_at_once, free_memory_mb
 from battle.store import AlreadyRunning, RunNotFound, RunStore, latest_run
 
+import utils.transport
+import utils.session
 EXIT_ERROR = 1
 EXIT_PAUSED = 75
 EXIT_SIGNAL_BASE = 128
